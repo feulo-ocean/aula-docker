@@ -1,0 +1,10 @@
+{
+  "name": "Curso de Docker",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {
+      "moby": false,
+      "dockerDashComposeVersion": "latest"
+    }
+  }
+}
